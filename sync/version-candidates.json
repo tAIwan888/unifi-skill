@@ -5,14 +5,6 @@
       "candidates": [
         {
           "product_label": "UniFi OS - Cloud Keys",
-          "publication_date": "2025-05-20T12:12:40+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-4-2-12/24268de3-8a56-4a16-b98a-8ad444fc992a",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "4.2.12"
-        },
-        {
-          "product_label": "UniFi OS - Cloud Keys",
           "publication_date": "2025-07-14T15:52:30+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-4-3-6/47fb8310-d6aa-420b-837f-b208a646480b",
@@ -162,12 +154,20 @@
           "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-6-0-19/43edc5a4-6c3e-4758-98a0-ef2057de0812",
           "verification": "CANDIDATE_UNREVIEWED",
           "version": "6.0.19"
+        },
+        {
+          "product_label": "UniFi OS - Cloud Keys",
+          "publication_date": "2026-12-01T16:33:04+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-6-1-7/7d5fffcf-aadd-4f6c-9918-ac7e99d8a65f",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.1.7"
         }
       ],
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_OS_CLOUD_KEYS_ONLY",
-      "source_sha256": "b36d8ad8f577e55e8d326c5021781a49387d9212ecd2f47cd043a269d5144ab5",
+      "source_sha256": "381c5c53b0ab899d3fae08d9b6663bb052dcacc045bef6b10edabfac637f6d9c",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
@@ -329,14 +329,6 @@
       "candidates": [
         {
           "product_label": "UniFi Network Application",
-          "publication_date": "2026-05-18T13:32:14+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-4-57/92694b29-fd78-4d52-906a-3211136610e2",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "10.4.57"
-        },
-        {
-          "product_label": "UniFi Network Application",
           "publication_date": "2026-06-25T15:40:55+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-54/fdfe1b15-091c-410b-9cb9-3de3acfc1255",
@@ -473,6 +465,14 @@
         },
         {
           "product_label": "UniFi Network Application",
+          "publication_date": "2026-11-30T16:30:26+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-11-1-61/d5c47b21-996c-4386-bee9-18643d92b2e7",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "11.1.61"
+        },
+        {
+          "product_label": "UniFi Network Application",
           "publication_date": "2026-09-08T12:56:48+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-9-0-120/97b8b06f-ce7c-4003-818f-8683aa14b09b",
@@ -491,7 +491,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_NETWORK_APPLICATION_ONLY",
-      "source_sha256": "55879a6fb85d2ee0e8161218ae0b75423e5bfce5a1925e036186626eb4f6ddb3",
+      "source_sha256": "e64f84b4ceb050f57c224b9e2aef545b4a20b1a941c1621cfbfd262940166aa2",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
@@ -1028,12 +1028,12 @@
           "version": "8.8.14"
         },
         {
-          "product_label": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more",
-          "publication_date": "2026-02-03T12:40:03+00:00",
+          "product_label": "UniFi Access Point & Wireless Bridge",
+          "publication_date": "2026-12-01T21:03:02+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U6-LR-U6-Lite-U6-and-more-6-7-41/e57d76ae-1bbd-4e95-818f-185afc0961f2",
+          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-8-16/2e9b1243-f6ec-4287-ab47-5f6046d44e9e",
           "verification": "CANDIDATE_UNREVIEWED",
-          "version": "6.7.41"
+          "version": "8.8.16"
         },
         {
           "product_label": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more",
@@ -1050,14 +1050,6 @@
           "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U6-LR-U6-Lite-and-more-6-7-57/97000981-b2ee-4a8d-a783-ed251b8c04c1",
           "verification": "CANDIDATE_UNREVIEWED",
           "version": "6.7.57"
-        },
-        {
-          "product_label": "UniFi Access Point for U7-LR",
-          "publication_date": "2026-02-03T12:41:42+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U7-LR-8-0-64/07f28441-5018-4c5e-82ed-f2a7e20481e2",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "8.0.64"
         },
         {
           "product_label": "UniFi Access Point for U7-LR",
@@ -1082,6 +1074,14 @@
           "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U7-LR-8-0-77/43d9ee85-eb78-4c21-92f8-5f3d7bcb6677",
           "verification": "CANDIDATE_UNREVIEWED",
           "version": "8.0.77"
+        },
+        {
+          "product_label": "UniFi Access Point for U7-LR",
+          "publication_date": "2026-12-02T05:47:16+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U7-LR-8-0-78/44e02c8d-6d31-4ea9-9e88-df0195a346c8",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "8.0.78"
         },
         {
           "product_label": "UniFi AirWire",
@@ -1111,7 +1111,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_AP_WIRELESS_FIRMWARE_ONLY",
-      "source_sha256": "05e711cb7f26289cae0626195fd49636c7a24560aef26cde44de04b2e7edb11f",
+      "source_sha256": "81273d0f17887b9c826cc70881e90cbf476906aee9a602312b7f634413998e7f",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     }
