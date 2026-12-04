@@ -26,7 +26,7 @@
       "sha256": "c52ff3e75245928140a0e2d378555a2dba55c6c07f97802e9c8ccb054f8c64d3",
       "title": "Backups and Migration in UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/360008976393-Backups-and-Migration-in-UniFi",
-      "vendor_updated_at": "2026-11-24T18:23:59Z"
+      "vendor_updated_at": "2026-12-04T10:42:16Z"
     },
     "cloud_architecture": {
       "article_id": 30319146145175,
@@ -50,7 +50,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_OS_DREAM_MACHINES_ONLY",
-      "sha256": "915653cd7655e83c15b1a73e6746d623972901c7b7f3a8aa0d15eece93be31f6",
+      "sha256": "d06aec8c2cb774dc770d64f15d902a5f8dd0740aa1878380e0694ec79ed0d305",
       "url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },
     "identity": {
@@ -116,11 +116,11 @@
       "vendor_updated_at": "2026-11-25T18:40:28Z"
     },
     "os_server_release_rss": {
-      "candidate_count": 10,
+      "candidate_count": 11,
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_OS_SERVER_ONLY",
-      "sha256": "f9af8faae411c74c688912751c46e55e7934fb36d672eac01c161c3595faa40e",
+      "sha256": "abc59b5d0a0e53cd9a860ca15dabcbc3b8b6e9ded3f357b8b714829c8d737418",
       "url": "https://community.ui.com/rss/releases/UniFi-OS-Server/76650b06-fc47-4892-9c12-25c64c39f842"
     },
     "platform_intro": {
@@ -155,7 +155,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_PROTECT_APPLICATION_ONLY",
-      "sha256": "b9f0ab61e8915dcb2f9fc5860516e19bb237aa5f7c5b11e9f19824b5eb7f3526",
+      "sha256": "6d1842068a69b214046af3da7aa44af842ea77f0f10bac7b57138ddc248009d6",
       "url": "https://community.ui.com/rss/releases/UniFi-Protect-Application/aada5f38-35d4-4525-9235-b14bd320e4d0"
     },
     "self_hosting": {
@@ -165,7 +165,7 @@
       "sha256": "c4f1be036b3a266461b9c11f10ef7a55d13f955f0b2e700b2eee673cecf56765",
       "title": "Self-Hosting UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi",
-      "vendor_updated_at": "2026-11-30T02:29:58Z"
+      "vendor_updated_at": "2026-12-04T00:07:34Z"
     },
     "site_manager_api": {
       "api_family": "site-manager",
