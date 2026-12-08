@@ -956,14 +956,6 @@
     "wifi_firmware_release_rss": {
       "candidates": [
         {
-          "product_label": "UniFi Access Point (U7-Mesh)",
-          "publication_date": "2026-03-02T15:04:06+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-U7-Mesh-8-4-7/09bfa588-4b20-43ff-b9f0-c42006471b6e",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "8.4.7"
-        },
-        {
           "product_label": "UniFi Access Point (all U7 and E7 models)",
           "publication_date": "2026-03-24T06:04:02+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
@@ -1052,6 +1044,14 @@
           "version": "6.7.54"
         },
         {
+          "product_label": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more",
+          "publication_date": "2026-12-05T09:03:20+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U6-LR-U6-Lite-U6-and-more-6-7-62/9967da03-5b05-490a-a72c-5938be4f06cc",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.7.62"
+        },
+        {
           "product_label": "UniFi Access Point for U6-LR, U6-Lite & more",
           "publication_date": "2026-08-25T14:57:18+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
@@ -1119,7 +1119,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_AP_WIRELESS_FIRMWARE_ONLY",
-      "source_sha256": "81273d0f17887b9c826cc70881e90cbf476906aee9a602312b7f634413998e7f",
+      "source_sha256": "e01406b0ac7d7a407cc81f5a9d92d652ea48aa66d7b2e4341d842b36df7108dc",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     }

@@ -113,7 +113,7 @@
       "sha256": "de5023a42ecea4723002c6955af990ee74eb0f74b14f26f0309a78f56b1e81b9",
       "title": "Getting Started with Official UniFi Hosting",
       "url": "https://help.ui.com/hc/en-us/articles/4415364143511-Getting-Started-with-Official-UniFi-Hosting",
-      "vendor_updated_at": "2026-11-25T18:40:28Z"
+      "vendor_updated_at": "2026-12-06T15:48:04Z"
     },
     "os_server_release_rss": {
       "candidate_count": 11,
@@ -139,7 +139,7 @@
       "sha256": "c375d90b001dbd1c0434c12478dfeabb5a83abfe41ba8b7dde316f6126bc8f8c",
       "title": "Getting Started with UniFi Protect",
       "url": "https://help.ui.com/hc/en-us/articles/27878858632599-Getting-Started-with-UniFi-Protect",
-      "vendor_updated_at": "2026-11-28T17:13:42Z"
+      "vendor_updated_at": "2026-12-06T17:33:25Z"
     },
     "protect_api": {
       "api_family": "protect",
@@ -165,7 +165,7 @@
       "sha256": "c4f1be036b3a266461b9c11f10ef7a55d13f955f0b2e700b2eee673cecf56765",
       "title": "Self-Hosting UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi",
-      "vendor_updated_at": "2026-12-04T00:07:34Z"
+      "vendor_updated_at": "2026-12-08T16:55:05Z"
     },
     "site_manager_api": {
       "api_family": "site-manager",
@@ -209,7 +209,7 @@
       "sha256": "87fdad1b32f9ff1756061bb465359b2c03806bef374e1b255acd9d06f90fd37a",
       "title": "UniFi Updates",
       "url": "https://help.ui.com/hc/en-us/articles/7605005245975-UniFi-Updates",
-      "vendor_updated_at": "2026-12-01T19:28:21Z"
+      "vendor_updated_at": "2026-12-07T21:56:33Z"
     },
     "vlan": {
       "article_id": 9761080275607,
@@ -227,7 +227,7 @@
       "sha256": "456eb1bc796392c20cca480afc76f3f057de70183e75374a589951acbb310c3e",
       "title": "UniFi Gateway - Introduction to VPNs",
       "url": "https://help.ui.com/hc/en-us/articles/7951513517079-UniFi-Gateway-Introduction-to-VPNs",
-      "vendor_updated_at": "2026-11-12T00:17:08Z"
+      "vendor_updated_at": "2026-12-05T18:11:45Z"
     },
     "wifi": {
       "article_id": 32065480092951,
@@ -243,7 +243,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_AP_WIRELESS_FIRMWARE_ONLY",
-      "sha256": "81273d0f17887b9c826cc70881e90cbf476906aee9a602312b7f634413998e7f",
+      "sha256": "e01406b0ac7d7a407cc81f5a9d92d652ea48aa66d7b2e4341d842b36df7108dc",
       "url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     },
     "zbf": {

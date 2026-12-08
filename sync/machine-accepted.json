@@ -243,7 +243,7 @@
         "body_word_count": 539,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Getting Started with Official UniFi Hosting",
-        "vendor_updated_at": "2026-11-25T18:40:28Z"
+        "vendor_updated_at": "2026-12-06T15:48:04Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -301,7 +301,7 @@
         "body_word_count": 380,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Getting Started with UniFi Protect",
-        "vendor_updated_at": "2026-11-28T17:13:42Z"
+        "vendor_updated_at": "2026-12-06T17:33:25Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -360,7 +360,7 @@
         "body_word_count": 1477,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-04T00:07:34Z"
+        "vendor_updated_at": "2026-12-08T16:55:05Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -455,7 +455,7 @@
         "body_word_count": 295,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Updates",
-        "vendor_updated_at": "2026-12-01T19:28:21Z"
+        "vendor_updated_at": "2026-12-07T21:56:33Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -494,7 +494,7 @@
         "body_word_count": 312,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Gateway - Introduction to VPNs",
-        "vendor_updated_at": "2026-11-12T00:17:08Z"
+        "vendor_updated_at": "2026-12-05T18:11:45Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -535,7 +535,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "81273d0f17887b9c826cc70881e90cbf476906aee9a602312b7f634413998e7f",
+      "source_sha256": "e01406b0ac7d7a407cc81f5a9d92d652ea48aa66d7b2e4341d842b36df7108dc",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     },
     "zbf": {
