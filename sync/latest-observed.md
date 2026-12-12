@@ -21,7 +21,7 @@
 | cloud_architecture | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/30319146145175-Understanding-UniFi-Cloud-Architecture |
 | self_hosting | CHANGED | OK | https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi |
 | official_hosting | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/4415364143511-Getting-Started-with-Official-UniFi-Hosting |
-| vlan | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/9761080275607-Creating-Virtual-Networks-VLANs |
+| vlan | CHANGED | OK | https://help.ui.com/hc/en-us/articles/9761080275607-Creating-Virtual-Networks-VLANs |
 | zbf | CHANGED | OK | https://help.ui.com/hc/en-us/articles/115003173168-Zone-Based-Firewalls-in-UniFi |
 | isolation | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/18965560820247-Implementing-Network-and-Client-Isolation-in-UniFi |
 | l3_routing | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/360042281174-Layer-3-Routing |

@@ -32,7 +32,7 @@
         "body_word_count": 945,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi - Device Adoption",
-        "vendor_updated_at": "2026-12-02T02:50:30Z"
+        "vendor_updated_at": "2026-12-11T15:47:38Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -51,7 +51,7 @@
         "body_word_count": 1451,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Backups and Migration in UniFi",
-        "vendor_updated_at": "2026-12-04T10:42:16Z"
+        "vendor_updated_at": "2026-12-10T01:56:39Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -167,7 +167,7 @@
         "body_word_count": 619,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Layer 3 Routing",
-        "vendor_updated_at": "2026-11-08T20:09:54Z"
+        "vendor_updated_at": "2026-12-09T11:10:27Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -209,7 +209,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "e64f84b4ceb050f57c224b9e2aef545b4a20b1a941c1621cfbfd262940166aa2",
+      "source_sha256": "a34e786ca14b19c1c8de65cc0fd9f9f313dbd1930f89595952478ba3b72d4af9",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
     "official_api": {
@@ -357,14 +357,14 @@
       ],
       "public_source_evidence": {
         "article_id": 34210126298775,
-        "body_word_count": 1477,
+        "body_word_count": 1487,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-08T16:55:05Z"
+        "vendor_updated_at": "2026-12-11T16:50:43Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
-      "source_sha256": "c4f1be036b3a266461b9c11f10ef7a55d13f955f0b2e700b2eee673cecf56765",
+      "source_sha256": "e2ebb31aa857c1edfc65c333c945eb08abcaab79b614a835832db242bdbfda45",
       "source_url": "https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi"
     },
     "site_manager_api": {
@@ -398,7 +398,7 @@
         "body_word_count": 1357,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Switch Settings",
-        "vendor_updated_at": "2026-11-20T14:40:08Z"
+        "vendor_updated_at": "2026-12-11T15:27:40Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -472,14 +472,14 @@
       ],
       "public_source_evidence": {
         "article_id": 9761080275607,
-        "body_word_count": 898,
+        "body_word_count": 910,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Creating Virtual Networks (VLANs)",
-        "vendor_updated_at": "2026-12-02T02:24:30Z"
+        "vendor_updated_at": "2026-12-10T04:32:00Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
-      "source_sha256": "66224041e9be3cb9624d3aadce877e347debc172deaea79d8431dc2f2eafeaae",
+      "source_sha256": "e451a310153abe3fe010cae5d22123e485de6a1b688758227be9942d87c59465",
       "source_url": "https://help.ui.com/hc/en-us/articles/9761080275607-Creating-Virtual-Networks-VLANs"
     },
     "vpn": {
@@ -535,7 +535,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "e01406b0ac7d7a407cc81f5a9d92d652ea48aa66d7b2e4341d842b36df7108dc",
+      "source_sha256": "f30c7b6636b1ada12d8f4ac3e0fe4bca67950374e6e663ce72010d7c9c327799",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     },
     "zbf": {
@@ -550,7 +550,7 @@
         "body_word_count": 1739,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Zone-Based Firewalls in UniFi",
-        "vendor_updated_at": "2026-12-01T21:29:44Z"
+        "vendor_updated_at": "2026-12-10T17:52:53Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",

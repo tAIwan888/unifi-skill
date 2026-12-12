@@ -84,7 +84,7 @@
     {
       "detail": "OK",
       "id": "vlan",
-      "status": "UNCHANGED",
+      "status": "CHANGED",
       "transport": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
       "url": "https://help.ui.com/hc/en-us/articles/9761080275607-Creating-Virtual-Networks-VLANs"
     },

@@ -329,14 +329,6 @@
       "candidates": [
         {
           "product_label": "UniFi Network Application",
-          "publication_date": "2026-06-25T15:40:55+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-54/fdfe1b15-091c-410b-9cb9-3de3acfc1255",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "10.5.54"
-        },
-        {
-          "product_label": "UniFi Network Application",
           "publication_date": "2026-07-13T15:34:18+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-62/5068df72-8188-4778-909f-e3fa870b119a",
@@ -473,6 +465,14 @@
         },
         {
           "product_label": "UniFi Network Application",
+          "publication_date": "2026-12-09T13:02:48+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-11-1-65/d043fc83-2a42-47f4-ad40-28c72c620923",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "11.1.65"
+        },
+        {
+          "product_label": "UniFi Network Application",
           "publication_date": "2026-09-08T12:56:48+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-9-0-120/97b8b06f-ce7c-4003-818f-8683aa14b09b",
@@ -491,7 +491,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_NETWORK_APPLICATION_ONLY",
-      "source_sha256": "e64f84b4ceb050f57c224b9e2aef545b4a20b1a941c1621cfbfd262940166aa2",
+      "source_sha256": "a34e786ca14b19c1c8de65cc0fd9f9f313dbd1930f89595952478ba3b72d4af9",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
@@ -957,14 +957,6 @@
       "candidates": [
         {
           "product_label": "UniFi Access Point (all U7 and E7 models)",
-          "publication_date": "2026-03-24T06:04:02+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-5-18/16307d34-3e20-4382-b638-a62c5598d8a6",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "8.5.18"
-        },
-        {
-          "product_label": "UniFi Access Point (all U7 and E7 models)",
           "publication_date": "2026-04-08T12:09:57+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Access-Point-all-U7-and-E7-models-8-5-21/ba1bacba-86ec-424e-96b5-90701c9eaf95",
@@ -1052,6 +1044,14 @@
           "version": "6.7.62"
         },
         {
+          "product_label": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more",
+          "publication_date": "2026-12-10T09:47:30+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-for-U6-LR-U6-Lite-U6-and-more-6-7-63/04bb7840-1698-4269-9cc0-14e0bc937674",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.7.63"
+        },
+        {
           "product_label": "UniFi Access Point for U6-LR, U6-Lite & more",
           "publication_date": "2026-08-25T14:57:18+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
@@ -1119,7 +1119,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_AP_WIRELESS_FIRMWARE_ONLY",
-      "source_sha256": "e01406b0ac7d7a407cc81f5a9d92d652ea48aa66d7b2e4341d842b36df7108dc",
+      "source_sha256": "f30c7b6636b1ada12d8f4ac3e0fe4bca67950374e6e663ce72010d7c9c327799",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     }
