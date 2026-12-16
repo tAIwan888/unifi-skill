@@ -17,7 +17,7 @@
       "sha256": "d453882cee8f12c50c123b16b68a4789f6e3f8c1bdfc10186256b49eb1297ae8",
       "title": "UniFi - Device Adoption",
       "url": "https://help.ui.com/hc/en-us/articles/360012622613-UniFi-Device-Adoption",
-      "vendor_updated_at": "2026-12-11T15:47:38Z"
+      "vendor_updated_at": "2026-12-16T03:13:16Z"
     },
     "backup_migration": {
       "article_id": 360008976393,
@@ -42,7 +42,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_OS_CLOUD_KEYS_ONLY",
-      "sha256": "381c5c53b0ab899d3fae08d9b6663bb052dcacc045bef6b10edabfac637f6d9c",
+      "sha256": "cf8cf1f448f44d6f2b33522dc0c437c685773714ed5fe60c1385061f743d08db",
       "url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
     "dream_machines_release_rss": {
@@ -50,7 +50,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_OS_DREAM_MACHINES_ONLY",
-      "sha256": "d06aec8c2cb774dc770d64f15d902a5f8dd0740aa1878380e0694ec79ed0d305",
+      "sha256": "5c15635041cfbca17cd1d62bb3652212a6ea37c9d46b44746274307023e8e135",
       "url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },
     "identity": {
@@ -104,7 +104,7 @@
       "sha256": "ec591973b946f189b2331d234fe07559e02f89883f77f6c3f97fc9decd21bb79",
       "title": "Getting Started with the Official UniFi API",
       "url": "https://help.ui.com/hc/en-us/articles/30076656117655-Getting-Started-with-the-Official-UniFi-API",
-      "vendor_updated_at": "2026-11-26T01:01:39Z"
+      "vendor_updated_at": "2026-12-14T12:08:13Z"
     },
     "official_hosting": {
       "article_id": 4415364143511,
@@ -139,7 +139,7 @@
       "sha256": "c375d90b001dbd1c0434c12478dfeabb5a83abfe41ba8b7dde316f6126bc8f8c",
       "title": "Getting Started with UniFi Protect",
       "url": "https://help.ui.com/hc/en-us/articles/27878858632599-Getting-Started-with-UniFi-Protect",
-      "vendor_updated_at": "2026-12-06T17:33:25Z"
+      "vendor_updated_at": "2026-12-15T00:32:11Z"
     },
     "protect_api": {
       "api_family": "protect",
@@ -155,7 +155,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_PROTECT_APPLICATION_ONLY",
-      "sha256": "6d1842068a69b214046af3da7aa44af842ea77f0f10bac7b57138ddc248009d6",
+      "sha256": "a3694f74b5fda0ae7b1cd1baf0945db25a77797c847691939bd67b61c017cdf2",
       "url": "https://community.ui.com/rss/releases/UniFi-Protect-Application/aada5f38-35d4-4525-9235-b14bd320e4d0"
     },
     "self_hosting": {
@@ -165,7 +165,7 @@
       "sha256": "e2ebb31aa857c1edfc65c333c945eb08abcaab79b614a835832db242bdbfda45",
       "title": "Self-Hosting UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi",
-      "vendor_updated_at": "2026-12-11T16:50:43Z"
+      "vendor_updated_at": "2026-12-15T17:44:40Z"
     },
     "site_manager_api": {
       "api_family": "site-manager",
@@ -209,7 +209,7 @@
       "sha256": "87fdad1b32f9ff1756061bb465359b2c03806bef374e1b255acd9d06f90fd37a",
       "title": "UniFi Updates",
       "url": "https://help.ui.com/hc/en-us/articles/7605005245975-UniFi-Updates",
-      "vendor_updated_at": "2026-12-07T21:56:33Z"
+      "vendor_updated_at": "2026-12-14T08:48:19Z"
     },
     "vlan": {
       "article_id": 9761080275607,
@@ -253,7 +253,7 @@
       "sha256": "98370a66f04b9d2e2425862f7e6cf24380ed3b50162c63e2778f8a239383937f",
       "title": "Zone-Based Firewalls in UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/115003173168-Zone-Based-Firewalls-in-UniFi",
-      "vendor_updated_at": "2026-12-10T17:52:53Z"
+      "vendor_updated_at": "2026-12-15T23:05:03Z"
     }
   }
 }

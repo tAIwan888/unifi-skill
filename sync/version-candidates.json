@@ -5,14 +5,6 @@
       "candidates": [
         {
           "product_label": "UniFi OS - Cloud Keys",
-          "publication_date": "2025-07-14T15:52:30+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-4-3-6/47fb8310-d6aa-420b-837f-b208a646480b",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "4.3.6"
-        },
-        {
-          "product_label": "UniFi OS - Cloud Keys",
           "publication_date": "2025-09-22T08:05:50+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-4-4-2/b62036a1-b660-454e-9cb4-08ed37af275a",
@@ -157,6 +149,14 @@
         },
         {
           "product_label": "UniFi OS - Cloud Keys",
+          "publication_date": "2026-12-15T11:45:38+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-6-1-11/24d0e58d-1e73-44cb-b984-7e05d5fe0f0c",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.1.11"
+        },
+        {
+          "product_label": "UniFi OS - Cloud Keys",
           "publication_date": "2026-12-01T16:33:04+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-6-1-7/7d5fffcf-aadd-4f6c-9918-ac7e99d8a65f",
@@ -167,20 +167,12 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_OS_CLOUD_KEYS_ONLY",
-      "source_sha256": "381c5c53b0ab899d3fae08d9b6663bb052dcacc045bef6b10edabfac637f6d9c",
+      "source_sha256": "cf8cf1f448f44d6f2b33522dc0c437c685773714ed5fe60c1385061f743d08db",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
     "dream_machines_release_rss": {
       "candidates": [
-        {
-          "product_label": "UniFi OS - Dream Machines",
-          "publication_date": "2025-10-30T16:11:32+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-4-4-6/b715fd40-77ec-4ccf-b712-abf87257f697",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "4.4.6"
-        },
         {
           "product_label": "UniFi OS - Dream Machines",
           "publication_date": "2026-01-12T10:44:12+00:00",
@@ -311,6 +303,14 @@
         },
         {
           "product_label": "UniFi OS - Dream Machines",
+          "publication_date": "2026-12-15T11:46:20+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-11/32109c82-ce3c-47b5-baa3-0612ae3cae3d",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.1.11"
+        },
+        {
+          "product_label": "UniFi OS - Dream Machines",
           "publication_date": "2026-12-02T10:25:35+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-7/cfe5bb90-9dba-4ae5-a558-dac54cc608b8",
@@ -321,7 +321,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_OS_DREAM_MACHINES_ONLY",
-      "source_sha256": "d06aec8c2cb774dc770d64f15d902a5f8dd0740aa1878380e0694ec79ed0d305",
+      "source_sha256": "5c15635041cfbca17cd1d62bb3652212a6ea37c9d46b44746274307023e8e135",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },
@@ -623,22 +623,6 @@
         },
         {
           "product_label": "UniFi Protect Application",
-          "publication_date": "2026-03-16T10:42:49+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Protect-Application-7-0-88/c66509fd-94ca-4f8e-984a-302e1d8aa97d",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "7.0.88"
-        },
-        {
-          "product_label": "UniFi Protect Application",
-          "publication_date": "2026-03-20T08:22:10+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Protect-Application-7-0-94/4f4fa7b3-e01e-4752-b73e-35daf6817c65",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "7.0.94"
-        },
-        {
-          "product_label": "UniFi Protect Application",
           "publication_date": "2026-05-14T13:24:09+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Protect-Application-7-1-55/c341413c-f65a-41d2-a83e-2a8f317b27ac",
@@ -764,12 +748,28 @@
           "source_url": "https://community.ui.com/releases/UniFi-Protect-Application-7-4-114/1ddcd89e-4ac4-4de9-a224-574532cad2ab",
           "verification": "CANDIDATE_UNREVIEWED",
           "version": "7.4.114"
+        },
+        {
+          "product_label": "UniFi Protect Application",
+          "publication_date": "2026-12-14T09:17:54+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Protect-Application-7-4-118/c186c61c-dae9-4138-979a-6cccc883de78",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "7.4.118"
+        },
+        {
+          "product_label": "UniFi Protect Application",
+          "publication_date": "2026-12-15T14:44:33+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Protect-Application-7-4-119/f294e039-d0e7-45d5-a526-59e59df31844",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "7.4.119"
         }
       ],
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_PROTECT_APPLICATION_ONLY",
-      "source_sha256": "6d1842068a69b214046af3da7aa44af842ea77f0f10bac7b57138ddc248009d6",
+      "source_sha256": "a3694f74b5fda0ae7b1cd1baf0945db25a77797c847691939bd67b61c017cdf2",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Protect-Application/aada5f38-35d4-4525-9235-b14bd320e4d0"
     },
