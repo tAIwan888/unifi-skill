@@ -32,7 +32,7 @@
         "body_word_count": 945,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi - Device Adoption",
-        "vendor_updated_at": "2026-12-16T03:13:16Z"
+        "vendor_updated_at": "2026-12-18T00:01:23Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -124,14 +124,14 @@
       ],
       "public_source_evidence": {
         "article_id": 16936895868823,
-        "body_word_count": 311,
+        "body_word_count": 347,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Endpoint Overview",
-        "vendor_updated_at": "2026-11-26T14:06:58Z"
+        "vendor_updated_at": "2026-12-16T14:06:44Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
-      "source_sha256": "7f0d24e5ec415d4a8ed8c68a6c43b98b2c564c51e4287f700e242763725ddb75",
+      "source_sha256": "5a4c81fa694a5a38cd1fecb2be2ea76b3cdc19335602b3903959e21acf8f473b",
       "source_url": "https://help.ui.com/hc/en-us/articles/16936895868823-UniFi-Endpoint-Overview"
     },
     "isolation": {
@@ -243,7 +243,7 @@
         "body_word_count": 539,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Getting Started with Official UniFi Hosting",
-        "vendor_updated_at": "2026-12-06T15:48:04Z"
+        "vendor_updated_at": "2026-12-16T23:26:16Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -360,7 +360,7 @@
         "body_word_count": 1487,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-15T17:44:40Z"
+        "vendor_updated_at": "2026-12-17T15:14:36Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -398,7 +398,7 @@
         "body_word_count": 1357,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Switch Settings",
-        "vendor_updated_at": "2026-12-11T15:27:40Z"
+        "vendor_updated_at": "2026-12-17T16:54:49Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -455,7 +455,7 @@
         "body_word_count": 295,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Updates",
-        "vendor_updated_at": "2026-12-14T08:48:19Z"
+        "vendor_updated_at": "2026-12-17T20:44:08Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -475,7 +475,7 @@
         "body_word_count": 910,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Creating Virtual Networks (VLANs)",
-        "vendor_updated_at": "2026-12-10T04:32:00Z"
+        "vendor_updated_at": "2026-12-18T02:47:32Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -550,7 +550,7 @@
         "body_word_count": 1739,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Zone-Based Firewalls in UniFi",
-        "vendor_updated_at": "2026-12-15T23:05:03Z"
+        "vendor_updated_at": "2026-12-17T11:11:26Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",

@@ -30,7 +30,7 @@
 | vpn | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/7951513517079-UniFi-Gateway-Introduction-to-VPNs |
 | protect | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/27878858632599-Getting-Started-with-UniFi-Protect |
 | access | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/17452334269975-Getting-Started-with-UniFi-Access |
-| identity | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/16936895868823-UniFi-Endpoint-Overview |
+| identity | CHANGED | OK | https://help.ui.com/hc/en-us/articles/16936895868823-UniFi-Endpoint-Overview |
 | talk | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/27057211577751-Getting-Started-with-UniFi-Talk |
 | backup_migration | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/360008976393-Backups-and-Migration-in-UniFi |
 | adoption | UNCHANGED | OK | https://help.ui.com/hc/en-us/articles/360012622613-UniFi-Device-Adoption |
