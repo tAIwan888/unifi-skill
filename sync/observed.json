@@ -17,7 +17,7 @@
       "sha256": "d453882cee8f12c50c123b16b68a4789f6e3f8c1bdfc10186256b49eb1297ae8",
       "title": "UniFi - Device Adoption",
       "url": "https://help.ui.com/hc/en-us/articles/360012622613-UniFi-Device-Adoption",
-      "vendor_updated_at": "2026-12-18T00:01:23Z"
+      "vendor_updated_at": "2026-12-20T02:47:18Z"
     },
     "backup_migration": {
       "article_id": 360008976393,
@@ -26,7 +26,7 @@
       "sha256": "c52ff3e75245928140a0e2d378555a2dba55c6c07f97802e9c8ccb054f8c64d3",
       "title": "Backups and Migration in UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/360008976393-Backups-and-Migration-in-UniFi",
-      "vendor_updated_at": "2026-12-10T01:56:39Z"
+      "vendor_updated_at": "2026-12-21T19:58:02Z"
     },
     "cloud_architecture": {
       "article_id": 30319146145175,
@@ -42,7 +42,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_OS_CLOUD_KEYS_ONLY",
-      "sha256": "cf8cf1f448f44d6f2b33522dc0c437c685773714ed5fe60c1385061f743d08db",
+      "sha256": "943b5a7ea97417d13f4488a01a15566c3f097793a907096fd2048ae75fba6211",
       "url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
     "dream_machines_release_rss": {
@@ -50,7 +50,7 @@
       "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
       "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
       "product_scope": "UNIFI_OS_DREAM_MACHINES_ONLY",
-      "sha256": "5c15635041cfbca17cd1d62bb3652212a6ea37c9d46b44746274307023e8e135",
+      "sha256": "13926a09ff082eda70fb8df9aa05b7814a083e588a2b0905680c0c0135c15ff9",
       "url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },
     "identity": {
@@ -69,7 +69,7 @@
       "sha256": "f5c7f11eb29973db9fa002d1a64a63f4b7e3201979de80aa4316af4491211cd2",
       "title": "Implementing Network and Client Isolation in UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/18965560820247-Implementing-Network-and-Client-Isolation-in-UniFi",
-      "vendor_updated_at": "2026-11-10T02:24:20Z"
+      "vendor_updated_at": "2026-12-18T17:34:52Z"
     },
     "l3_routing": {
       "article_id": 360042281174,
@@ -165,7 +165,7 @@
       "sha256": "e2ebb31aa857c1edfc65c333c945eb08abcaab79b614a835832db242bdbfda45",
       "title": "Self-Hosting UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/34210126298775-Self-Hosting-UniFi",
-      "vendor_updated_at": "2026-12-17T15:14:36Z"
+      "vendor_updated_at": "2026-12-21T21:17:23Z"
     },
     "site_manager_api": {
       "api_family": "site-manager",
@@ -218,7 +218,7 @@
       "sha256": "e451a310153abe3fe010cae5d22123e485de6a1b688758227be9942d87c59465",
       "title": "Creating Virtual Networks (VLANs)",
       "url": "https://help.ui.com/hc/en-us/articles/9761080275607-Creating-Virtual-Networks-VLANs",
-      "vendor_updated_at": "2026-12-18T02:47:32Z"
+      "vendor_updated_at": "2026-12-19T20:31:01Z"
     },
     "vpn": {
       "article_id": 7951513517079,
@@ -236,7 +236,7 @@
       "sha256": "9aa9d109a4940bc5f3b5a64f63d3c57ac2280186d83524c518c71024c6d69958",
       "title": "UniFi WiFi SSID and AP Settings Overview",
       "url": "https://help.ui.com/hc/en-us/articles/32065480092951-UniFi-WiFi-SSID-and-AP-Settings-Overview",
-      "vendor_updated_at": "2026-11-13T10:59:38Z"
+      "vendor_updated_at": "2026-12-22T02:55:52Z"
     },
     "wifi_firmware_release_rss": {
       "candidate_count": 20,
@@ -253,7 +253,7 @@
       "sha256": "98370a66f04b9d2e2425862f7e6cf24380ed3b50162c63e2778f8a239383937f",
       "title": "Zone-Based Firewalls in UniFi",
       "url": "https://help.ui.com/hc/en-us/articles/115003173168-Zone-Based-Firewalls-in-UniFi",
-      "vendor_updated_at": "2026-12-17T11:11:26Z"
+      "vendor_updated_at": "2026-12-22T00:42:39Z"
     }
   }
 }

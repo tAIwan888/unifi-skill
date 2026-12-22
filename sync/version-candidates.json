@@ -5,14 +5,6 @@
       "candidates": [
         {
           "product_label": "UniFi OS - Cloud Keys",
-          "publication_date": "2025-09-22T08:05:50+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-4-4-2/b62036a1-b660-454e-9cb4-08ed37af275a",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "4.4.2"
-        },
-        {
-          "product_label": "UniFi OS - Cloud Keys",
           "publication_date": "2025-10-07T09:34:29+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-4-4-3/7355d64a-166f-4ebe-9e05-994cc1837cf0",
@@ -157,6 +149,14 @@
         },
         {
           "product_label": "UniFi OS - Cloud Keys",
+          "publication_date": "2026-12-21T18:15:58+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-6-1-12/73e30d6d-32bf-44d3-b68e-7996c0a5a74c",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.1.12"
+        },
+        {
+          "product_label": "UniFi OS - Cloud Keys",
           "publication_date": "2026-12-01T16:33:04+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Cloud-Keys-6-1-7/7d5fffcf-aadd-4f6c-9918-ac7e99d8a65f",
@@ -167,20 +167,12 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_OS_CLOUD_KEYS_ONLY",
-      "source_sha256": "cf8cf1f448f44d6f2b33522dc0c437c685773714ed5fe60c1385061f743d08db",
+      "source_sha256": "943b5a7ea97417d13f4488a01a15566c3f097793a907096fd2048ae75fba6211",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
     "dream_machines_release_rss": {
       "candidates": [
-        {
-          "product_label": "UniFi OS - Dream Machines",
-          "publication_date": "2026-01-12T10:44:12+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-5-0-10/32c58fd2-ed50-4fff-a181-2708b273ebdd",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "5.0.10"
-        },
         {
           "product_label": "UniFi OS - Dream Machines",
           "publication_date": "2026-02-03T12:51:50+00:00",
@@ -311,6 +303,14 @@
         },
         {
           "product_label": "UniFi OS - Dream Machines",
+          "publication_date": "2026-12-21T18:16:30+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-12/842fe1c2-b8a0-4fb6-8049-9799b2e200af",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "6.1.12"
+        },
+        {
+          "product_label": "UniFi OS - Dream Machines",
           "publication_date": "2026-12-02T10:25:35+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-OS-Dream-Machines-6-1-7/cfe5bb90-9dba-4ae5-a558-dac54cc608b8",
@@ -321,7 +321,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_OS_DREAM_MACHINES_ONLY",
-      "source_sha256": "5c15635041cfbca17cd1d62bb3652212a6ea37c9d46b44746274307023e8e135",
+      "source_sha256": "13926a09ff082eda70fb8df9aa05b7814a083e588a2b0905680c0c0135c15ff9",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },

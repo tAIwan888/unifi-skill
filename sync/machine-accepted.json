@@ -32,7 +32,7 @@
         "body_word_count": 945,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi - Device Adoption",
-        "vendor_updated_at": "2026-12-18T00:01:23Z"
+        "vendor_updated_at": "2026-12-20T02:47:18Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -51,7 +51,7 @@
         "body_word_count": 1451,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Backups and Migration in UniFi",
-        "vendor_updated_at": "2026-12-10T01:56:39Z"
+        "vendor_updated_at": "2026-12-21T19:58:02Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -93,7 +93,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "cf8cf1f448f44d6f2b33522dc0c437c685773714ed5fe60c1385061f743d08db",
+      "source_sha256": "943b5a7ea97417d13f4488a01a15566c3f097793a907096fd2048ae75fba6211",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
     "dream_machines_release_rss": {
@@ -112,7 +112,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "5c15635041cfbca17cd1d62bb3652212a6ea37c9d46b44746274307023e8e135",
+      "source_sha256": "13926a09ff082eda70fb8df9aa05b7814a083e588a2b0905680c0c0135c15ff9",
       "source_url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },
     "identity": {
@@ -147,7 +147,7 @@
         "body_word_count": 504,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Implementing Network and Client Isolation in UniFi",
-        "vendor_updated_at": "2026-11-10T02:24:20Z"
+        "vendor_updated_at": "2026-12-18T17:34:52Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -360,7 +360,7 @@
         "body_word_count": 1487,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-17T15:14:36Z"
+        "vendor_updated_at": "2026-12-21T21:17:23Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -475,7 +475,7 @@
         "body_word_count": 910,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Creating Virtual Networks (VLANs)",
-        "vendor_updated_at": "2026-12-18T02:47:32Z"
+        "vendor_updated_at": "2026-12-19T20:31:01Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -513,7 +513,7 @@
         "body_word_count": 2215,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi WiFi SSID and AP Settings Overview",
-        "vendor_updated_at": "2026-11-13T10:59:38Z"
+        "vendor_updated_at": "2026-12-22T02:55:52Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -550,7 +550,7 @@
         "body_word_count": 1739,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Zone-Based Firewalls in UniFi",
-        "vendor_updated_at": "2026-12-17T11:11:26Z"
+        "vendor_updated_at": "2026-12-22T00:42:39Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
