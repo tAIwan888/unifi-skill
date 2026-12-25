@@ -329,14 +329,6 @@
       "candidates": [
         {
           "product_label": "UniFi Network Application",
-          "publication_date": "2026-07-13T15:34:18+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-62/5068df72-8188-4778-909f-e3fa870b119a",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "10.5.62"
-        },
-        {
-          "product_label": "UniFi Network Application",
           "publication_date": "2026-07-22T16:44:44+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-66/9fd6a940-8f43-4071-a36a-28edcc7e5032",
@@ -473,6 +465,14 @@
         },
         {
           "product_label": "UniFi Network Application",
+          "publication_date": "2026-12-23T16:38:07+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-11-1-67/a0eee249-cb43-4889-94b4-50691b4cc06e",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "11.1.67"
+        },
+        {
+          "product_label": "UniFi Network Application",
           "publication_date": "2026-09-08T12:56:48+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-9-0-120/97b8b06f-ce7c-4003-818f-8683aa14b09b",
@@ -491,7 +491,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_NETWORK_APPLICATION_ONLY",
-      "source_sha256": "a34e786ca14b19c1c8de65cc0fd9f9f313dbd1930f89595952478ba3b72d4af9",
+      "source_sha256": "8fdc9c9dbbc98a9bdc95489ba8bfc6f3ad45b5ddd08065093df081cc079a5948",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
@@ -1028,6 +1028,14 @@
           "version": "8.8.16"
         },
         {
+          "product_label": "UniFi Access Point & Wireless Bridge",
+          "publication_date": "2026-12-25T12:06:36+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Access-Point-and-Wireless-Bridge-8-9-6/369ef8b1-db5c-4126-973f-664b2756bbe5",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "8.9.6"
+        },
+        {
           "product_label": "UniFi Access Point for U6-LR, U6-Lite, U6+ & more",
           "publication_date": "2026-06-15T18:08:41+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
@@ -1092,14 +1100,6 @@
           "version": "8.0.78"
         },
         {
-          "product_label": "UniFi AirWire",
-          "publication_date": "2026-03-27T07:42:41+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-AirWire-8-5-19/113a8d09-c1bf-4274-82c0-c142781a081b",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "8.5.19"
-        },
-        {
           "product_label": "UniFi AirWire and UDB Switch",
           "publication_date": "2026-04-10T08:17:08+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
@@ -1119,7 +1119,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_AP_WIRELESS_FIRMWARE_ONLY",
-      "source_sha256": "f30c7b6636b1ada12d8f4ac3e0fe4bca67950374e6e663ce72010d7c9c327799",
+      "source_sha256": "1ababa4283c7c270ff6a4a2934167da04c21bc497055baf4f0268fb5d967f334",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     }

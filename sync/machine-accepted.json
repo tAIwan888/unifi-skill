@@ -32,7 +32,7 @@
         "body_word_count": 945,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi - Device Adoption",
-        "vendor_updated_at": "2026-12-20T02:47:18Z"
+        "vendor_updated_at": "2026-12-25T06:26:59Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -127,7 +127,7 @@
         "body_word_count": 347,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Endpoint Overview",
-        "vendor_updated_at": "2026-12-16T14:06:44Z"
+        "vendor_updated_at": "2026-12-22T17:30:17Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -209,7 +209,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "a34e786ca14b19c1c8de65cc0fd9f9f313dbd1930f89595952478ba3b72d4af9",
+      "source_sha256": "8fdc9c9dbbc98a9bdc95489ba8bfc6f3ad45b5ddd08065093df081cc079a5948",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
     "official_api": {
@@ -243,7 +243,7 @@
         "body_word_count": 539,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Getting Started with Official UniFi Hosting",
-        "vendor_updated_at": "2026-12-16T23:26:16Z"
+        "vendor_updated_at": "2026-12-23T12:24:13Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -360,7 +360,7 @@
         "body_word_count": 1487,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-21T21:17:23Z"
+        "vendor_updated_at": "2026-12-25T14:57:31Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -455,7 +455,7 @@
         "body_word_count": 295,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Updates",
-        "vendor_updated_at": "2026-12-17T20:44:08Z"
+        "vendor_updated_at": "2026-12-25T15:39:40Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -535,7 +535,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "f30c7b6636b1ada12d8f4ac3e0fe4bca67950374e6e663ce72010d7c9c327799",
+      "source_sha256": "1ababa4283c7c270ff6a4a2934167da04c21bc497055baf4f0268fb5d967f334",
       "source_url": "https://community.ui.com/rss/releases/UAP-USW-Firmware/9fc3b2fa-9e73-449a-924f-470e79884470"
     },
     "zbf": {
@@ -550,7 +550,7 @@
         "body_word_count": 1739,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Zone-Based Firewalls in UniFi",
-        "vendor_updated_at": "2026-12-22T00:42:39Z"
+        "vendor_updated_at": "2026-12-24T03:36:10Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
