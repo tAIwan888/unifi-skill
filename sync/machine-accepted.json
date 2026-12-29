@@ -32,7 +32,7 @@
         "body_word_count": 945,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi - Device Adoption",
-        "vendor_updated_at": "2026-12-25T06:26:59Z"
+        "vendor_updated_at": "2026-12-29T16:03:59Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -51,7 +51,7 @@
         "body_word_count": 1451,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Backups and Migration in UniFi",
-        "vendor_updated_at": "2026-12-21T19:58:02Z"
+        "vendor_updated_at": "2026-12-29T14:13:08Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -209,7 +209,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "8fdc9c9dbbc98a9bdc95489ba8bfc6f3ad45b5ddd08065093df081cc079a5948",
+      "source_sha256": "f6ebafb6c07368b690a5b943bba1da3b5e7b282e25ea8b3396bba01125ee2ec6",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
     "official_api": {
@@ -282,7 +282,7 @@
         "body_word_count": 992,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Introduction to UniFi",
-        "vendor_updated_at": "2026-11-24T02:54:26Z"
+        "vendor_updated_at": "2026-12-27T13:21:33Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -301,7 +301,7 @@
         "body_word_count": 380,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Getting Started with UniFi Protect",
-        "vendor_updated_at": "2026-12-15T00:32:11Z"
+        "vendor_updated_at": "2026-12-29T14:22:30Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -360,7 +360,7 @@
         "body_word_count": 1487,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-25T14:57:31Z"
+        "vendor_updated_at": "2026-12-27T02:41:42Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -398,7 +398,7 @@
         "body_word_count": 1357,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Switch Settings",
-        "vendor_updated_at": "2026-12-17T16:54:49Z"
+        "vendor_updated_at": "2026-12-26T02:56:44Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -455,7 +455,7 @@
         "body_word_count": 295,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Updates",
-        "vendor_updated_at": "2026-12-25T15:39:40Z"
+        "vendor_updated_at": "2026-12-29T02:28:24Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -513,7 +513,7 @@
         "body_word_count": 2215,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi WiFi SSID and AP Settings Overview",
-        "vendor_updated_at": "2026-12-22T02:55:52Z"
+        "vendor_updated_at": "2026-12-28T01:03:23Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -550,7 +550,7 @@
         "body_word_count": 1739,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Zone-Based Firewalls in UniFi",
-        "vendor_updated_at": "2026-12-24T03:36:10Z"
+        "vendor_updated_at": "2026-12-28T16:48:40Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",

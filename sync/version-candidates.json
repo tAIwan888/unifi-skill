@@ -329,14 +329,6 @@
       "candidates": [
         {
           "product_label": "UniFi Network Application",
-          "publication_date": "2026-07-22T16:44:44+00:00",
-          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
-          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-66/9fd6a940-8f43-4071-a36a-28edcc7e5032",
-          "verification": "CANDIDATE_UNREVIEWED",
-          "version": "10.5.66"
-        },
-        {
-          "product_label": "UniFi Network Application",
           "publication_date": "2026-07-23T19:49:00+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-10-5-67/375288b9-a4b4-46f1-a19d-5c787d342c2b",
@@ -473,6 +465,14 @@
         },
         {
           "product_label": "UniFi Network Application",
+          "publication_date": "2026-12-29T09:27:26+00:00",
+          "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
+          "source_url": "https://community.ui.com/releases/UniFi-Network-Application-11-1-69/eea17d26-1114-47b3-9f5e-a91e7223f6cc",
+          "verification": "CANDIDATE_UNREVIEWED",
+          "version": "11.1.69"
+        },
+        {
+          "product_label": "UniFi Network Application",
           "publication_date": "2026-09-08T12:56:48+00:00",
           "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
           "source_url": "https://community.ui.com/releases/UniFi-Network-Application-9-0-120/97b8b06f-ce7c-4003-818f-8683aa14b09b",
@@ -491,7 +491,7 @@
       "release_channel": "UNKNOWN_NOT_VALIDATED_FROM_RSS",
       "review_status": "CANDIDATES_NOT_VERIFIED",
       "source_scope": "UNIFI_NETWORK_APPLICATION_ONLY",
-      "source_sha256": "8fdc9c9dbbc98a9bdc95489ba8bfc6f3ad45b5ddd08065093df081cc079a5948",
+      "source_sha256": "f6ebafb6c07368b690a5b943bba1da3b5e7b282e25ea8b3396bba01125ee2ec6",
       "source_status": "VALIDATED_THIS_RUN",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Network-Application/e6712595-81bb-4829-8e42-9e2630fabcfe"
     },
