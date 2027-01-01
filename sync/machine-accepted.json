@@ -32,7 +32,7 @@
         "body_word_count": 945,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi - Device Adoption",
-        "vendor_updated_at": "2026-12-29T16:03:59Z"
+        "vendor_updated_at": "2026-12-31T08:28:10Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -93,7 +93,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "943b5a7ea97417d13f4488a01a15566c3f097793a907096fd2048ae75fba6211",
+      "source_sha256": "30b6394edd3aacb4bf873921044263f85d09cb7bf141ec9b19966faf62a0d458",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Cloud-Key-Firmware/c4ccd194-4cbf-4738-b07d-0aa6f04d178e"
     },
     "dream_machines_release_rss": {
@@ -112,7 +112,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "13926a09ff082eda70fb8df9aa05b7814a083e588a2b0905680c0c0135c15ff9",
+      "source_sha256": "eb015ffb84785be4136c524298eb5eeaf31467c8664bb957a4dddbdfced64f74",
       "source_url": "https://community.ui.com/rss/releases/UniFi-OS-Dream-Machines/b0f0a740-021e-4027-a778-ceba983be74b"
     },
     "identity": {
@@ -127,7 +127,7 @@
         "body_word_count": 347,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "UniFi Endpoint Overview",
-        "vendor_updated_at": "2026-12-22T17:30:17Z"
+        "vendor_updated_at": "2026-12-30T15:29:48Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -147,7 +147,7 @@
         "body_word_count": 504,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Implementing Network and Client Isolation in UniFi",
-        "vendor_updated_at": "2026-12-18T17:34:52Z"
+        "vendor_updated_at": "2026-12-30T22:24:34Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -243,7 +243,7 @@
         "body_word_count": 539,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Getting Started with Official UniFi Hosting",
-        "vendor_updated_at": "2026-12-23T12:24:13Z"
+        "vendor_updated_at": "2026-12-31T03:57:05Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -260,14 +260,14 @@
         "M10"
       ],
       "public_source_evidence": {
-        "candidate_count": 11,
+        "candidate_count": 12,
         "channel_scope": "CHANNEL_UNVERIFIED_MANUAL_REVIEW_REQUIRED",
         "fetch_method": "OFFICIAL_COMMUNITY_SCOPED_RELEASE_RSS",
         "product_scope": "UNIFI_OS_SERVER_ONLY"
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "abc59b5d0a0e53cd9a860ca15dabcbc3b8b6e9ded3f357b8b714829c8d737418",
+      "source_sha256": "1d58f357b84d330879c40f3f8972614d1a77407bd9079b36313204442cbd2d79",
       "source_url": "https://community.ui.com/rss/releases/UniFi-OS-Server/76650b06-fc47-4892-9c12-25c64c39f842"
     },
     "platform_intro": {
@@ -344,7 +344,7 @@
       },
       "release_channel_approved": false,
       "source_kind": "release_rss",
-      "source_sha256": "a3694f74b5fda0ae7b1cd1baf0945db25a77797c847691939bd67b61c017cdf2",
+      "source_sha256": "4e16542ee56395a1519063a04d643b255d5e1cfb34a8779226f60a3ee3b774a6",
       "source_url": "https://community.ui.com/rss/releases/UniFi-Protect-Application/aada5f38-35d4-4525-9235-b14bd320e4d0"
     },
     "self_hosting": {
@@ -360,7 +360,7 @@
         "body_word_count": 1487,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Self-Hosting UniFi",
-        "vendor_updated_at": "2026-12-27T02:41:42Z"
+        "vendor_updated_at": "2026-12-31T02:39:59Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
@@ -550,7 +550,7 @@
         "body_word_count": 1739,
         "fetch_method": "PUBLIC_ANONYMOUS_HELP_CENTER_API",
         "title": "Zone-Based Firewalls in UniFi",
-        "vendor_updated_at": "2026-12-28T16:48:40Z"
+        "vendor_updated_at": "2026-12-31T15:15:25Z"
       },
       "release_channel_approved": false,
       "source_kind": "help_article",
